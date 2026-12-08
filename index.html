@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kammari Vivekananda | Python Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR (sticky + responsive) -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">Vivek<span>.dev</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certificates</a>
+      <a href="#contact">Contact</a>
+      <a href="Kammari_Vivekananda_Resume.pdf" target="_blank" class="btn btn-primary">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section hero">
+  <div class="container hero-inner">
+    <div>
+      <p class="hello">Hello, I am</p>
+      <h1>Kammari Vivekananda, <span>Python Full Stack Developer</span></h1>
+      <p class="intro">Python full stack developer from Hyderabad with 300+ hours of hands-on coding in Python, HTML, CSS and JavaScript. Seeking a Python Full Stack Developer role.</p>
+      <div class="btn-row">
+        <a href="Kammari_Vivekananda_Resume.pdf" target="_blank" class="btn btn-primary">View Resume</a>
+        <a href="Kammari_Vivekananda_Resume.pdf" download class="btn btn-outline">Download Resume</a>
+      </div>
+    </div>
+    <!-- Replace profile.jpg with your own professional photo -->
+    <img src="https://res.cloudinary.com/lbnahtnz/image/upload/v1796742213/vivekpicture.jpg" alt="Kammari Vivekananda" class="profile" onerror="this.src='https://placehold.co/400x400?text=Your+Photo'">
+  </div>
+</section>
+
+<!-- ABOUT + EDUCATION TIMELINE -->
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Me</h2>
+    <p class="sub">B.Tech Electronics and Communication Engineering graduate, now in project-based Python full stack training at NxtWave. I enjoy turning requirements into working products.</p>
+    <div class="stats">
+      <div class="card"><strong>300+</strong><span>hours of hands-on coding</span></div>
+      <div class="card"><strong>2</strong><span>projects built</span></div>
+      <div class="card"><strong>3</strong><span>Cisco certificates</span></div>
+    </div>
+    <h3>Education</h3>
+    <div class="timeline">
+      <div class="card t-item"><small>2026 to 2027</small><h4>NxtWave Intensive, Python Full Stack Developer</h4><p>Hyderabad. Project-based training.</p></div>
+      <div class="card t-item"><small>2022 to 2026</small><h4>B.Tech in Electronics and Communication Engineering</h4><p>GITAM University, Hyderabad. CGPA: 7.2 / 10.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS (filled by script.js) -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2>Skills</h2>
+    <p class="sub">The technologies and tools used to build the projects below.</p>
+    <h3>Tech skills</h3><div class="skill-grid" id="techSkills"></div>
+    <h3>Tools</h3><div class="skill-grid" id="tools"></div>
+  </div>
+</section>
+
+<!-- PROJECTS (filled by script.js) -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2>Projects</h2>
+    <p class="sub">What I have built.</p>
+    <div class="project-grid" id="projectGrid"></div>
+    <button class="btn btn-outline center" id="moreBtn">View more projects</button>
+  </div>
+</section>
+
+<section id="certifications" class="section">
+  <div class="container">
+    <h2>Certifications</h2>
+    <div class="stats">
+      <a class="card c-item" href="https://drive.google.com/file/d/1v_HleO_q97qIks5uHYmFs1wyvb_OAjy4/view?usp=sharing" target="_blank" rel="noopener"><small>Cisco Networking Academy, 2025</small>Python Essentials 1</a>
+      <a class="card c-item" href="https://drive.google.com/file/d/1JhlMxRCFf1e8e0OFEQRBE473Ghrg8Ig2/view?usp=sharing" target="_blank" rel="noopener"><small>Cisco Networking Academy, 2025</small>Python Essentials 2</a>
+      <a class="card c-item" href="https://drive.google.com/file/d/1DCfI-YnwgWinei2B_g9O-98vpzJchphw/view?usp=sharing" target="_blank" rel="noopener"><small>Cisco Networking Academy, 2025</small>Introduction to Cybersecurity</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container contact-grid">
+    <div>
+      <h2>Contact</h2>
+      <p class="sub">Open to Python Full Stack Developer roles.</p>
+      <a class="card c-item" href="https://www.linkedin.com/in/vivekchary-5b239b306" target="_blank"><small>LinkedIn</small>linkedin.com/in/vivekchary-5b239b306</a>
+      <a class="card c-item" href="https://github.com/vivekchary326" target="_blank"><small>GitHub</small>github.com/vivekchary326</a>
+      <a class="card c-item" href="mailto:vivekchary2302@gmail.com"><small>Email</small>vivekchary2302@gmail.com</a>
+      <a class="card c-item" href="tel:+919391761001"><small>Phone</small>+91 93917 61001</a>
+    </div>
+    <form class="card form" id="contactForm">
+      <h3>Send a message</h3>
+      <label>Name<input type="text" name="name" required></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Open in email app</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Kammari Vivekananda</footer>
+<script src="script.js"></script>
+</body>
+</html>

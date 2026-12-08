@@ -1,0 +1,89 @@
+/* 3 colours + 1 font, used everywhere */
+:root { --primary:#4f46e5; --accent:#0f9f8f; --dark:#111827; --text:#4b5563; --bg:#f7f8fb; --line:#e5e7eb; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:80px; }
+body { font-family:'Manrope',sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
+a { color:inherit; text-decoration:none; }
+img { max-width:100%; }
+.container { width:90%; max-width:1100px; margin:auto; }
+.section { padding:70px 0; border-bottom:1px solid var(--line); }
+h1,h2,h3,h4 { color:var(--dark); }
+h2 { font-size:2rem; }
+h3 { margin:30px 0 14px; }
+.sub { max-width:650px; margin-bottom:24px; }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; }
+
+/* Buttons */
+.btn { display:inline-block; padding:10px 22px; border-radius:8px; font-weight:600; border:2px solid var(--primary); cursor:pointer; font-family:inherit; font-size:1rem; }
+.btn-primary { background:var(--primary); color:#fff; }
+.btn-outline { background:transparent; color:var(--primary); }
+.center { display:block; margin:24px auto 0; }
+
+/* Navbar */
+.navbar { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line); }
+.nav-inner { display:flex; justify-content:space-between; align-items:center; height:70px; }
+.logo { font-size:1.5rem; font-weight:800; color:var(--dark); }
+.logo span { color:var(--primary); }
+.nav-links { display:flex; gap:28px; align-items:center; }
+.nav-links a:not(.btn):hover { color:var(--primary); }
+.menu-btn { display:none; font-size:1.6rem; background:none; border:none; cursor:pointer; }
+
+/* Hero */
+.hero-inner { display:flex; align-items:center; justify-content:space-between; gap:40px; }
+.hello { color:var(--accent); font-weight:600; }
+h1 { font-size:3.4rem; line-height:1.15; margin:10px 0 20px; }
+h1 span { color:var(--primary); }
+.intro { font-size:1.15rem; max-width:560px; margin-bottom:28px; }
+.btn-row { display:flex; gap:14px; flex-wrap:wrap; }
+.profile { width:320px; height:320px; border-radius:50%; object-fit:cover; border:6px solid var(--primary); }
+
+/* About */
+.stats { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.stats strong { display:block; font-size:1.8rem; color:var(--primary); }
+.timeline { border-left:3px solid var(--accent); padding-left:24px; display:grid; gap:16px; }
+.t-item { position:relative; }
+.t-item::before { content:""; position:absolute; left:-33px; top:20px; width:14px; height:14px; border-radius:50%; background:#fff; border:3px solid var(--primary); }
+.t-item small { color:var(--primary); font-weight:600; }
+
+/* Skills */
+.skill-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:12px; }
+.skill-grid .card { display:flex; align-items:center; gap:10px; font-weight:600; }
+.skill-grid i { font-size:1.6rem; }
+
+/* Projects */
+.project-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.project { padding:0; overflow:hidden; }
+.project.hidden { display:none; }
+.project img { width:100%; height:170px; object-fit:cover; }
+.project-body { padding:16px; }
+.tags { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 14px; }
+.tags span { background:#eef2ff; color:var(--primary); font-size:.8rem; padding:3px 10px; border-radius:20px; font-weight:600; }
+.project .btn { padding:6px 14px; font-size:.9rem; }
+
+/* Contact */
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+.c-item { display:block; margin-bottom:12px; color:var(--dark); }
+.c-item small { display:block; color:var(--accent); font-weight:600; }
+.form label { display:block; margin-bottom:14px; font-weight:600; color:var(--dark); }
+.form input, .form textarea { width:100%; margin-top:6px; padding:10px; border:1px solid var(--line); border-radius:8px; font-family:inherit; }
+footer { text-align:center; padding:24px; }
+
+/* Tablet */
+@media (max-width:900px) {
+  .project-grid { grid-template-columns:repeat(2,1fr); }
+  .hero-inner { flex-direction:column-reverse; text-align:center; }
+  .btn-row { justify-content:center; }
+  h1 { font-size:2.6rem; }
+  .contact-grid { grid-template-columns:1fr; }
+}
+/* Phone */
+@media (max-width:760px) {
+  .menu-btn { display:block; }
+  .nav-links { display:none; position:absolute; top:70px; left:0; right:0; background:#fff; flex-direction:column; padding:20px; border-bottom:1px solid var(--line); }
+  .nav-links.open { display:flex; }
+}
+@media (max-width:600px) {
+  .project-grid, .stats { grid-template-columns:1fr; }
+  .profile { width:220px; height:220px; }
+  h1 { font-size:2rem; }
+}
